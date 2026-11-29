@@ -33,9 +33,12 @@ and run the cells in order. The notebook installs MedMNIST and
 downloads the dataset automatically.
 
 ## Project status
-Baseline training is complete. A model experiment, final test
-evaluation, and Git branch/pull request/revert demonstrations
-will be added.
+Baseline training, the dropout experiment, and final test evaluation
+are complete. The experiment was merged through pull request #1.
+The Git revert demonstration is recorded on demonstrate-revert.
+
+## Completed Google Colab notebook
+https://colab.research.google.com/drive/1lwVh8ruz9IiBkyeXJEledfE7H8zry-6W?usp=sharing
 
 ## Limitations
 This is an educational project, not a clinical diagnostic tool.
