@@ -43,3 +43,34 @@ The dataset is imbalanced and uses low-resolution images.
 
 ## Dataset source
 https://medmnist.com/
+
+## Completed experiment and final evaluation
+The full analysis is in PneumoniaMNIST_CNN_Dropout.ipynb.
+It includes baseline training, the dropout experiment, model selection,
+and final test evaluation.
+
+| Model | Best validation loss | Validation accuracy |
+|---|---:|---:|
+| Baseline CNN (rerun) | 0.1016 | 95.99% |
+| CNN with dropout (0.3) | 0.1046 | 95.99% |
+
+The baseline was selected using its lower validation loss.
+The original baseline notebook records an earlier run with loss 0.1019.
+
+### Test results: selected baseline
+- Test images: 624
+- Accuracy: 84.94%
+- Balanced accuracy: 80.26%
+- ROC AUC: 0.9275
+- True negatives: 144
+- False positives: 90
+- False negatives: 4
+- True positives: 386
+
+The model detected most pneumonia cases but mislabeled 90 normal
+images as pneumonia. Test results were not used for further tuning.
+
+### Git workflow
+The experiment-dropout branch was merged through pull request #1.
+On demonstrate-revert, commit daf78ee added a temporary README note.
+Commit 87d51f5 reversed it using git revert, preserving both commits.
