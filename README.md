@@ -43,5 +43,3 @@ The dataset is imbalanced and uses low-resolution images.
 
 ## Dataset source
 https://medmnist.com/
-
-Temporary note for the Git revert demonstration.
